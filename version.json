@@ -1,10 +1,10 @@
 {
-  "latest_version": "1.0.74",
-  "build_number": 75,
+  "latest_version": "1.0.75",
+  "build_number": 76,
   "minimum_build": 1,
   "is_mandatory": false,
-  "release_notes": "Mejoras TIC: alineación completa de formularios para los 13 tipos de equipo, almacenamiento y RAM directa al registrar celulares, visibilidad precisa de procesador, carga instantánea de campos por tipo de recurso y movimientos filtrados para consumibles y servicios.",
-  "download_url": "https://github.com/PORTALDONLUIS/app-agricola-releases/releases/download/v1.0.74/app-release.apk",
-  "file_size_bytes": 99946867,
-  "sha256": "75613372d52dedc444a50917736cd9cd98a9e248fe73c5c979015b4c7bfd2474"
+  "release_notes": "Mejoras TIC: Mejora de Cartilla Fertilidad - Resumen Whatsapp Acaros",
+  "download_url": "https://github.com/PORTALDONLUIS/app-agricola-releases/releases/download/v1.0.75/app-release.apk",
+  "file_size_bytes": 99979567,
+  "sha256": "fe9242fb0545a6fd3494d3cb055e3e3a17e7cb252157d96dc26ce808033930f6"
 }
