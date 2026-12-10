@@ -1,10 +1,10 @@
 {
-  "latest_version": "1.0.75",
-  "build_number": 76,
+  "latest_version": "1.0.76",
+  "build_number": 77,
   "minimum_build": 1,
   "is_mandatory": false,
-  "release_notes": "Mejoras TIC: Mejora de Cartilla Fertilidad - Resumen Whatsapp Acaros",
-  "download_url": "https://github.com/PORTALDONLUIS/app-agricola-releases/releases/download/v1.0.75/app-release.apk",
+  "release_notes": "Mejoras TIC: Mejora de Cartilla Fitosanidad",
+  "download_url": "https://github.com/PORTALDONLUIS/app-agricola-releases/releases/download/v1.0.76/app-release.apk",
   "file_size_bytes": 99979567,
-  "sha256": "fe9242fb0545a6fd3494d3cb055e3e3a17e7cb252157d96dc26ce808033930f6"
+  "sha256": "c9f25bfbcfe986e9f6c40fa911b8d7e7e2e6901143eef2606094228ad9e0d6fd"
 }
