@@ -1,10 +1,10 @@
 {
-  "latest_version": "1.0.78",
-  "build_number": 79,
+  "latest_version": "1.0.79",
+  "build_number": 80,
   "minimum_build": 1,
   "is_mandatory": false,
-  "release_notes": "Mejoras TIC: múltiples fotos dinámicas en informes, nueva sección Repuestos, insumos y servicios con filtro rápido de baterías de radio y control de stock y entregadas, y soporte de tipos Tablet y PDA.",
-  "download_url": "https://github.com/PORTALDONLUIS/app-agricola-releases/releases/download/v1.0.78/app-release.apk",
-  "file_size_bytes": 100045207,
-  "sha256": "a67b4c8d11d9545c41ab1059adf9e4b047a4db62b1603604b22bc00ba249fad3"
+  "release_notes": "Mejoras TIC: soporte para Monitores, selección de áreas usuarias en impresoras compartidas, vinculación de equipo padre, chips rápidos de accesorios y devolución, y filtros por subtipo en repuestos e insumos.",
+  "download_url": "https://github.com/PORTALDONLUIS/app-agricola-releases/releases/download/v1.0.79/app-release.apk",
+  "file_size_bytes": 100061591,
+  "sha256": "3e846f935447ff8e91e2e7af27d9f7bf0e0c7525a3f34d447c421eb99d9d63de"
 }
