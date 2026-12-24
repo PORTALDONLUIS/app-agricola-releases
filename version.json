@@ -1,10 +1,10 @@
 {
-  "latest_version": "1.0.79",
-  "build_number": 80,
+  "latest_version": "1.0.80",
+  "build_number": 81,
   "minimum_build": 1,
   "is_mandatory": false,
-  "release_notes": "Mejoras TIC: soporte para Monitores, selección de áreas usuarias en impresoras compartidas, vinculación de equipo padre, chips rápidos de accesorios y devolución, y filtros por subtipo en repuestos e insumos.",
-  "download_url": "https://github.com/PORTALDONLUIS/app-agricola-releases/releases/download/v1.0.79/app-release.apk",
-  "file_size_bytes": 100061591,
-  "sha256": "3e846f935447ff8e91e2e7af27d9f7bf0e0c7525a3f34d447c421eb99d9d63de"
+  "release_notes": "Mejoras TIC: vista expandida de RAM y discos instalados, retiro y rescate de piezas a Stock TIC o descarte por dano, entrega y recambio de accesorios desde stock en ficha de equipo, ficha detallada completa y filtros rapidos de RAM y Discos y Pantallas en repuestos.",
+  "download_url": "https://github.com/PORTALDONLUIS/app-agricola-releases/releases/download/v1.0.80/app-release.apk",
+  "file_size_bytes": 100061899,
+  "sha256": "7a7e15177bd7f301b65d77fe47b0ebf029e7d30890e192ae2afc303b40b306ad"
 }
