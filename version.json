@@ -1,10 +1,10 @@
 {
-  "latest_version": "1.0.80",
-  "build_number": 81,
+  "latest_version": "1.0.81",
+  "build_number": 82,
   "minimum_build": 1,
   "is_mandatory": false,
-  "release_notes": "Mejoras TIC: vista expandida de RAM y discos instalados, retiro y rescate de piezas a Stock TIC o descarte por dano, entrega y recambio de accesorios desde stock en ficha de equipo, ficha detallada completa y filtros rapidos de RAM y Discos y Pantallas en repuestos.",
-  "download_url": "https://github.com/PORTALDONLUIS/app-agricola-releases/releases/download/v1.0.80/app-release.apk",
-  "file_size_bytes": 100061899,
-  "sha256": "7a7e15177bd7f301b65d77fe47b0ebf029e7d30890e192ae2afc303b40b306ad"
+  "release_notes": "mejora cartilla fertilidad",
+  "download_url": "https://github.com/PORTALDONLUIS/app-agricola-releases/releases/download/v1.0.81/app-release.apk",
+  "file_size_bytes": 100061831,
+  "sha256": "c5271d9b2429d6abcd07470a1de1b1656e144d9f7750da95e9d680120f679c11"
 }
