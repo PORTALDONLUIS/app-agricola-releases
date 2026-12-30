@@ -1,10 +1,10 @@
 {
-  "latest_version": "1.0.81",
-  "build_number": 82,
+  "latest_version": "1.0.82",
+  "build_number": 83,
   "minimum_build": 1,
   "is_mandatory": false,
-  "release_notes": "mejora cartilla fertilidad",
-  "download_url": "https://github.com/PORTALDONLUIS/app-agricola-releases/releases/download/v1.0.81/app-release.apk",
-  "file_size_bytes": 100061831,
-  "sha256": "c5271d9b2429d6abcd07470a1de1b1656e144d9f7750da95e9d680120f679c11"
+  "release_notes": "Mejoras TIC y cartillas: incluye ajustes de Fertilidad, Brotacion y Brote Racimo de la 1.0.81, visualizacion de ultima devolucion en ficha de equipo con PDF y edicion directa de observaciones, condicion y destino, y chips rapidos al corregir actas.",
+  "download_url": "https://github.com/PORTALDONLUIS/app-agricola-releases/releases/download/v1.0.82/app-release.apk",
+  "file_size_bytes": 100061899,
+  "sha256": "df09e02a2d8efb6fbd821d30934586f56818547daaa53867145ffda3321ae0f1"
 }
