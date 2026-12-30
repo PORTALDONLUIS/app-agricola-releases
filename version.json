@@ -1,10 +1,10 @@
 {
-  "latest_version": "1.0.82",
-  "build_number": 83,
+  "latest_version": "1.0.83",
+  "build_number": 84,
   "minimum_build": 1,
   "is_mandatory": false,
-  "release_notes": "Mejoras TIC y cartillas: incluye ajustes de Fertilidad, Brotacion y Brote Racimo de la 1.0.81, visualizacion de ultima devolucion en ficha de equipo con PDF y edicion directa de observaciones, condicion y destino, y chips rapidos al corregir actas.",
-  "download_url": "https://github.com/PORTALDONLUIS/app-agricola-releases/releases/download/v1.0.82/app-release.apk",
-  "file_size_bytes": 100061899,
-  "sha256": "df09e02a2d8efb6fbd821d30934586f56818547daaa53867145ffda3321ae0f1"
+  "release_notes": "Mejoras TIC: alineación completa de formularios con DonTec Web, secciones de personas y firmas en entregas y devoluciones, visibilidad del firmante sobre cada firma, listas completas hasta 500 opciones y ocultamiento dinámico según acción.",
+  "download_url": "https://github.com/PORTALDONLUIS/app-agricola-releases/releases/download/v1.0.83/app-release.apk",
+  "file_size_bytes": 100160203,
+  "sha256": "d34898282f434bc1046af00bb0586d040fece453f7668933b2cd1c1f556b708e"
 }
